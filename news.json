@@ -1,6 +1,24 @@
 {
-  "updated": "2026.11.29",
+  "updated": "2026.11.30",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "'26.10월 국세수입 동향",
+      "date": "2026.11.30",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080086"
+    },
+    {
+      "src": "재정경제부",
+      "title": "'26.10월 산업활동동향 및 평가",
+      "date": "2026.11.30",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080090"
+    },
+    {
+      "src": "재정경제부",
+      "title": "아세안+3 거시경제조사기구(AMRO) 2026 연례협의 실시",
+      "date": "2026.11.29",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080089"
+    },
     {
       "src": "재정경제부",
       "title": "시장상황점검회의 개최",
@@ -72,24 +90,6 @@
       "title": "2026년 비공개기록물 공개재분류 결과",
       "date": "2026.11.24",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080039"
-    },
-    {
-      "src": "재정경제부",
-      "title": "‘쉬었음’ 청년을 다시 내:일로… 청년일자리팀, 제2회 ‘국민 체감 대상’",
-      "date": "2026.11.23",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080028"
-    },
-    {
-      "src": "재정경제부",
-      "title": "긴급 시장상황점검회의 개최",
-      "date": "2026.11.22",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080021"
-    },
-    {
-      "src": "재정경제부",
-      "title": "'26.11월 국고채 「모집 방식 비경쟁인수」 발행 미실시",
-      "date": "2026.11.19",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080007"
     }
   ]
 }
