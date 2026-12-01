@@ -1,6 +1,18 @@
 {
-  "updated": "2026.11.30",
+  "updated": "2026.12.01",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "한일 양자간 통화스왑 연장 계약 체결",
+      "date": "2026.12.01",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080102"
+    },
+    {
+      "src": "재정경제부",
+      "title": "2026 세제개편안 재경위 전체회의 통과",
+      "date": "2026.11.30",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080101"
+    },
     {
       "src": "재정경제부",
       "title": "'26.10월 국세수입 동향",
@@ -12,6 +24,12 @@
       "title": "'26.10월 산업활동동향 및 평가",
       "date": "2026.11.30",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080090"
+    },
+    {
+      "src": "재정경제부",
+      "title": "전략경제자문단 에너지분과 현장 방문",
+      "date": "2026.11.30",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080091"
     },
     {
       "src": "재정경제부",
@@ -72,24 +90,6 @@
       "title": "이형일 부총리, 임금체계 개편 우수기업 방문",
       "date": "2026.11.25",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080064"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2026 다자개발은행(MDB) 프로젝트 플라자 개최",
-      "date": "2026.11.24",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080029"
-    },
-    {
-      "src": "재정경제부",
-      "title": "「아세안+3 재무차관 및 중앙은행 부총재회의」 참석",
-      "date": "2026.11.24",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080035"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2026년 비공개기록물 공개재분류 결과",
-      "date": "2026.11.24",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080039"
     }
   ]
 }
