@@ -1,6 +1,48 @@
 {
-  "updated": "2026.12.01",
+  "updated": "2026.12.03",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "'26.11월 소비자물가 동향",
+      "date": "2026.12.02",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080117"
+    },
+    {
+      "src": "재정경제부",
+      "title": "물가관계차관회의 개최",
+      "date": "2026.12.02",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080113"
+    },
+    {
+      "src": "재정경제부",
+      "title": "산업 경쟁력 강화 및 민생 안정을 위해 내년도 할당관세 추진",
+      "date": "2026.12.02",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080110"
+    },
+    {
+      "src": "재정경제부",
+      "title": "「전기차 산업 경쟁력 강화방안」 발표",
+      "date": "2026.12.02",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080111"
+    },
+    {
+      "src": "재정경제부",
+      "title": "비상경제장관회의 개최",
+      "date": "2026.12.02",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080112"
+    },
+    {
+      "src": "재정경제부",
+      "title": "[보도참고] 정부, 정년연장 특위 법안 발의 결정 존중",
+      "date": "2026.12.02",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080130"
+    },
+    {
+      "src": "재정경제부",
+      "title": "지역경제교육센터 지정 결과",
+      "date": "2026.12.02",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080132"
+    },
     {
       "src": "재정경제부",
       "title": "한일 양자간 통화스왑 연장 계약 체결",
@@ -48,48 +90,6 @@
       "title": "「한중일 및 아세안+3 재무차관 및 중앙은행 부총재 회의」 참석 및 주요인사 면담 결과",
       "date": "2026.11.27",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080066"
-    },
-    {
-      "src": "재정경제부",
-      "title": "개인투자용 국채 12월 발행 미실시",
-      "date": "2026.11.26",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080049"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 2026년 3/4분기 가계동향조사 결과",
-      "date": "2026.11.26",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080050"
-    },
-    {
-      "src": "재정경제부",
-      "title": "권대영 1차관, 「월급방위대 TF」 2차 회의 개최",
-      "date": "2026.11.26",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080055"
-    },
-    {
-      "src": "재정경제부",
-      "title": "AI시대, 전략산업의 미래를 위한 정책과제 제안",
-      "date": "2026.11.26",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080058"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 2026년 종합부동산세 고지",
-      "date": "2026.11.26",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080076"
-    },
-    {
-      "src": "재정경제부",
-      "title": "26.12월 국고채, 재정증권, 원화표시 외평채 발행 계획",
-      "date": "2026.11.26",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080077"
-    },
-    {
-      "src": "재정경제부",
-      "title": "이형일 부총리, 임금체계 개편 우수기업 방문",
-      "date": "2026.11.25",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080064"
     }
   ]
 }
