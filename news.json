@@ -1,6 +1,36 @@
 {
-  "updated": "2026.12.07",
+  "updated": "2026.12.08",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "제13회 「KTB(Korea Treasury Bond)) 국제 컨퍼런스」 개최",
+      "date": "2026.12.08",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080160"
+    },
+    {
+      "src": "재정경제부",
+      "title": "2026년 12월 물가연동국고채 종목별 연동계수",
+      "date": "2026.12.07",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080159"
+    },
+    {
+      "src": "재정경제부",
+      "title": "국제탄소시장 투자포럼에서 온실가스 감축사업 발굴과 투자 기회 모색",
+      "date": "2026.12.07",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080152"
+    },
+    {
+      "src": "재정경제부",
+      "title": "AI 활용 부정행위 방지 가이드라인 배포, 공공기관 채용시험 대응 강화",
+      "date": "2026.12.07",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080158"
+    },
+    {
+      "src": "재정경제부",
+      "title": "제10회 한-중남미 무역·혁신 포럼 개최",
+      "date": "2026.12.07",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080166"
+    },
     {
       "src": "재정경제부",
       "title": "교실·지역 현장에서 빛난 교육 우수사례 선정, '2026 대한민국 경제교육대상' 시상",
@@ -60,36 +90,6 @@
       "title": "산업 경쟁력 강화 및 민생 안정을 위해 내년도 할당관세 추진",
       "date": "2026.12.02",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080110"
-    },
-    {
-      "src": "재정경제부",
-      "title": "「전기차 산업 경쟁력 강화방안」 발표",
-      "date": "2026.12.02",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080111"
-    },
-    {
-      "src": "재정경제부",
-      "title": "비상경제장관회의 개최",
-      "date": "2026.12.02",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080112"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 정부, 정년연장 특위 법안 발의 결정 존중",
-      "date": "2026.12.02",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080130"
-    },
-    {
-      "src": "재정경제부",
-      "title": "지역경제교육센터 지정 결과",
-      "date": "2026.12.02",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080132"
-    },
-    {
-      "src": "재정경제부",
-      "title": "한일 양자간 통화스왑 연장 계약 체결",
-      "date": "2026.12.01",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080102"
     }
   ]
 }
