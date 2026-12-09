@@ -1,11 +1,47 @@
 {
-  "updated": "2026.12.08",
+  "updated": "2026.12.09",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "비상경제장관회의 개최",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080181"
+    },
+    {
+      "src": "재정경제부",
+      "title": "우리 청년 5명, 글로벌 기후 금융 무대에 진출",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080193"
+    },
+    {
+      "src": "재정경제부",
+      "title": "경제협력개발기구(OECD) 고위급 투자위원회의 참석 및 주요인사 면담",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080176"
+    },
+    {
+      "src": "재정경제부",
+      "title": "\"새로운 시장은 열고, 투자의 길은 넓힙니다\", 「현장중심 기업투자·혁신 지원방안(3차)」 발표",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080179"
+    },
+    {
+      "src": "재정경제부",
+      "title": "제278차 대외경제장관회의 개최",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080180"
+    },
     {
       "src": "재정경제부",
       "title": "제13회 「KTB(Korea Treasury Bond)) 국제 컨퍼런스」 개최",
       "date": "2026.12.08",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080160"
+    },
+    {
+      "src": "재정경제부",
+      "title": "「해외경제정보드림」, 연 방문자 2천만 명 돌파",
+      "date": "2026.12.08",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080172"
     },
     {
       "src": "재정경제부",
@@ -54,42 +90,6 @@
       "title": "「외국환거래법」 일부개정법률 등 시행",
       "date": "2026.12.03",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080120"
-    },
-    {
-      "src": "재정경제부",
-      "title": "범부처 민생안정지원단, 소공인 지원 현장 방문",
-      "date": "2026.12.03",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080125"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 2026년 가계금융복지조사 주요내용 및 시사점",
-      "date": "2026.12.03",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080133"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 중소기업 및 소상공인 관련 달라지는 조세제도",
-      "date": "2026.12.03",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080140"
-    },
-    {
-      "src": "재정경제부",
-      "title": "'26.11월 소비자물가 동향",
-      "date": "2026.12.02",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080117"
-    },
-    {
-      "src": "재정경제부",
-      "title": "물가관계차관회의 개최",
-      "date": "2026.12.02",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080113"
-    },
-    {
-      "src": "재정경제부",
-      "title": "산업 경쟁력 강화 및 민생 안정을 위해 내년도 할당관세 추진",
-      "date": "2026.12.02",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080110"
     }
   ]
 }
