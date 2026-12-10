@@ -1,17 +1,53 @@
 {
-  "updated": "2026.12.09",
+  "updated": "2026.12.10",
   "items": [
     {
       "src": "재정경제부",
-      "title": "비상경제장관회의 개최",
+      "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
+      "date": "2026.12.10",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202"
+    },
+    {
+      "src": "재정경제부",
+      "title": "확대 거시경제금융회의 개최",
+      "date": "2026.12.10",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200"
+    },
+    {
+      "src": "재정경제부",
+      "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최",
+      "date": "2026.12.10",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080195"
+    },
+    {
+      "src": "재정경제부",
+      "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
+      "date": "2026.12.10",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203"
+    },
+    {
+      "src": "재정경제부",
+      "title": "권대영 제1차관, 서비스산업총연합회 창립 14주년 기념행사 축사",
+      "date": "2026.12.10",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080199"
+    },
+    {
+      "src": "재정경제부",
+      "title": "KSP 업계 라운드 테이블 개최",
       "date": "2026.12.09",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080181"
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080190"
     },
     {
       "src": "재정경제부",
       "title": "우리 청년 5명, 글로벌 기후 금융 무대에 진출",
       "date": "2026.12.09",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080193"
+    },
+    {
+      "src": "재정경제부",
+      "title": "무늬만 Made In Korea, 한국을 경유한 우회 수출 대응 방안 마련",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080178"
     },
     {
       "src": "재정경제부",
@@ -33,6 +69,12 @@
     },
     {
       "src": "재정경제부",
+      "title": "비상경제장관회의 개최",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080181"
+    },
+    {
+      "src": "재정경제부",
       "title": "제13회 「KTB(Korea Treasury Bond)) 국제 컨퍼런스」 개최",
       "date": "2026.12.08",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080160"
@@ -48,48 +90,6 @@
       "title": "2026년 12월 물가연동국고채 종목별 연동계수",
       "date": "2026.12.07",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080159"
-    },
-    {
-      "src": "재정경제부",
-      "title": "국제탄소시장 투자포럼에서 온실가스 감축사업 발굴과 투자 기회 모색",
-      "date": "2026.12.07",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080152"
-    },
-    {
-      "src": "재정경제부",
-      "title": "AI 활용 부정행위 방지 가이드라인 배포, 공공기관 채용시험 대응 강화",
-      "date": "2026.12.07",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080158"
-    },
-    {
-      "src": "재정경제부",
-      "title": "제10회 한-중남미 무역·혁신 포럼 개최",
-      "date": "2026.12.07",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080166"
-    },
-    {
-      "src": "재정경제부",
-      "title": "교실·지역 현장에서 빛난 교육 우수사례 선정, '2026 대한민국 경제교육대상' 시상",
-      "date": "2026.12.04",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080139"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2027 재정경제부 소관 예산 39.0조원 확정",
-      "date": "2026.12.04",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080143"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 경제협력개발기구, 12월 경제전망 발표",
-      "date": "2026.12.04",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080151"
-    },
-    {
-      "src": "재정경제부",
-      "title": "「외국환거래법」 일부개정법률 등 시행",
-      "date": "2026.12.03",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080120"
     }
   ]
 }
