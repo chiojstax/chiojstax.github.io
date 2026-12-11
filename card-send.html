@@ -47,7 +47,7 @@
 
 <script>
 /* 받는 주소 · 카드사별 화면 — 주소에는 카드사·연도·기간만 실음(개인정보 없음)
-   주소 모양: card-send.html#c=shinhan&y=2026&p=h2   (p: h1 상반기 · h2 하반기 · y 1년) */
+   주소 모양: card-send.html#c=shinhan&y=2026&p=h2   (p: h1 상반기 · h2 하반기 · y 1년, 비우면 1년 · t=2027-01-05 처럼 적으면 그 날 모습 미리 보기) */
 var OFFICE = { mail: 'chiojs@naver.com', tel: '02-497-0081', name: '최주석세무회계사무소' };
 
 var SITES = {
@@ -124,7 +124,8 @@ function render() {
       '<a class="tel" href="tel:' + OFFICE.tel + '">' + OFFICE.tel + '</a></div>';
     return;
   }
-  var pr = period(y, q.p), plan = site.plan(new Date(), pr.from, pr.to);
+  var now = /^\d{4}-\d{2}-\d{2}$/.test(q.t || '') ? new Date(q.t + 'T12:00:00') : new Date();   // t=날짜: 그 날 열었을 때 모습 미리 보기(사무실 확인용)
+  var pr = period(y, q.p), plan = site.plan(now, pr.from, pr.to);
   var stepPeriod;
   if (plan.kind === 'default') {
     stepPeriod = '기간은 <span class="em">건드리지 않습니다.</span> 처음 나온 화면 그대로 두세요.';
@@ -133,10 +134,12 @@ function render() {
   } else if (plan.kind === 'btn') {
     stepPeriod = TAP + ' → <span class="k">' + plan.btn + '</span> → 맨 아래 <span class="k">조회</span>' + FIG;
   } else {
-    stepPeriod = TAP + ' → <span class="k">직접선택</span> → <span class="em">' + fmt(plan.from) + ' ~ ' + fmt(plan.to) + '</span> → <span class="k">조회</span>' + FIG +
+    stepPeriod = TAP + ' → <span class="k">직접선택</span> → 시작일 <span class="em">' + fmt(plan.from) + '</span> · 종료일 <span class="em">' + fmt(plan.to) + '</span> → 맨 아래 <span class="k">조회</span>' +
+      '<p class="small">시작일·종료일 칸을 누르면 달력이 나옵니다.</p>' + FIG +
       (plan.kind === 'late' ? '<p class="small">이 기간이 선택되지 않으면 사무실로 전화 주세요.</p>' : '');
   }
   app.innerHTML =
+    (q.t ? '<p class="small" style="color:#e11d48;margin:0 0 6px">미리 보기 — ' + esc(fmt(now)) + '에 열었을 때 모습</p>' : '') +
     '<p class="office">' + esc(OFFICE.name) + '</p>' +
     '<h1>' + esc(site.name) + ' 사용내역 보내기</h1>' +
     '<p class="lead">' + esc(pr.label) + ' · 1분이면 됩니다</p>' +
