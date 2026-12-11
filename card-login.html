@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>신한카드 로그인 승인 | 최주석세무회계사무소</title>
+<style>
+  :root { --ink:#16202e; --sub:#5b6676; --line:#dfe4ec; --bg:#f4f6fa; --main:#0046ff; --warn:#b45309; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif; word-break:keep-all; }
+  .wrap { max-width:520px; margin:0 auto; padding:24px 16px 48px; }
+  .office { font-size:13px; color:var(--sub); }
+  h1 { font-size:22px; line-height:1.35; margin:6px 0 6px; }
+  .lead { color:var(--sub); margin:0 0 20px; }
+  .go { display:block; width:100%; border:0; border-radius:14px; background:var(--main); color:#fff; font-size:19px; font-weight:700; padding:19px 12px; margin:4px 0 8px; text-align:center; text-decoration:none; }
+  .go:active { opacity:.85; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; margin:14px 0; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  .code { font-size:30px; font-weight:800; letter-spacing:4px; text-align:center; color:var(--main); margin:6px 0; }
+  ol { margin:0; padding-left:20px; color:var(--sub); font-size:14px; }
+  ol li { margin-bottom:4px; }
+  .small { font-size:13px; color:var(--sub); margin:8px 0 0; }
+  .tel { color:var(--main); text-decoration:none; font-weight:700; }
+  .bad { text-align:center; padding:28px 8px; color:var(--sub); }
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+var OFFICE = { tel: '02-497-0081', name: '최주석세무회계사무소' };
+
+function readHash() {
+  var o = {};
+  location.hash.replace(/^#/, '').split('&').forEach(function (kv) {
+    var i = kv.indexOf('=');
+    if (i > 0) o[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1));
+  });
+  return o;
+}
+function esc(s){ return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+
+var q = readHash(), app = document.getElementById('app');
+var code = (q.code || '').replace(/[^0-9]/g, '');
+if (!code) {
+  app.innerHTML = '<p class="office">' + esc(OFFICE.name) + '</p><div class="card bad">승인 링크가 올바르지 않습니다.<br>사무실에서 받은 링크를 다시 눌러 주세요.<br><br><a class="tel" href="tel:' + OFFICE.tel + '">' + OFFICE.tel + '</a></div>';
+} else {
+  var isiOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  var deep = isiOS
+    ? 'shinhan-sr-ansimclick://pay?srCode=' + code
+    : 'intent://pay?srCode=' + code + '#Intent;scheme=shinhan-sr-ansimclick;package=com.shcard.smartpay;end';
+  app.innerHTML =
+    '<p class="office">' + esc(OFFICE.name) + '</p>' +
+    '<h1>신한카드 로그인 승인</h1>' +
+    '<p class="lead">아래 단추를 누르면 신한 SOL페이가 열립니다. 지문(또는 간편번호)으로 승인만 해 주세요.</p>' +
+    '<a class="go" id="go" href="' + deep + '">신한 SOL페이로 승인하기</a>' +
+    '<p class="small" style="text-align:center">누르면 SOL페이 앱이 열립니다. 승인하면 끝입니다.</p>' +
+    '<div class="card"><h2>앱이 안 열리면</h2>' +
+    '<ol><li>신한 SOL페이 앱을 직접 엽니다.</li>' +
+    '<li>우측 위 <b>PC로그인연결</b>을 누릅니다.</li>' +
+    '<li>아래 숫자를 입력하고 승인합니다.</li></ol>' +
+    '<div class="code">' + esc(code) + '</div></div>' +
+    '<p class="small">잘 안 되면 <a class="tel" href="tel:' + OFFICE.tel + '">' + OFFICE.tel + '</a></p>';
+}
+</script>
+</body>
+</html>
