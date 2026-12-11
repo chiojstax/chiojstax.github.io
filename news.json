@@ -1,6 +1,18 @@
 {
-  "updated": "2026.12.10",
+  "updated": "2026.12.11",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
+      "date": "2026.12.11",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080213"
+    },
+    {
+      "src": "재정경제부",
+      "title": "2027년 정부포상 운영계획",
+      "date": "2026.12.11",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080216"
+    },
     {
       "src": "재정경제부",
       "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
@@ -78,18 +90,6 @@
       "title": "제13회 「KTB(Korea Treasury Bond)) 국제 컨퍼런스」 개최",
       "date": "2026.12.08",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080160"
-    },
-    {
-      "src": "재정경제부",
-      "title": "「해외경제정보드림」, 연 방문자 2천만 명 돌파",
-      "date": "2026.12.08",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080172"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2026년 12월 물가연동국고채 종목별 연동계수",
-      "date": "2026.12.07",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080159"
     }
   ]
 }
