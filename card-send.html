@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>카드 사용내역 보내기 | 최주석세무회계사무소</title>
+<style>
+  :root { --ink:#16202e; --sub:#5b6676; --line:#dfe4ec; --bg:#f4f6fa; --main:#0b5fff; --ok:#0a8a4a; --warn:#b45309; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 -apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif; word-break:keep-all; }
+  .wrap { max-width:520px; margin:0 auto; padding:20px 16px 48px; }
+  .office { font-size:13px; color:var(--sub); }
+  h1 { font-size:22px; line-height:1.35; margin:6px 0 4px; }
+  .lead { color:var(--sub); margin:0 0 18px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px; margin-bottom:14px; }
+  .mail { display:flex; align-items:center; gap:10px; }
+  .mail b { font-size:19px; letter-spacing:.2px; flex:1; overflow-wrap:anywhere; }
+  .mini { border:1px solid var(--line); background:#fff; border-radius:9px; padding:9px 12px; font-size:14px; color:var(--ink); }
+  .go { display:block; width:100%; border:0; border-radius:14px; background:var(--main); color:#fff; font-size:18px; font-weight:700; padding:17px 12px; margin:4px 0 6px; }
+  .go:active { opacity:.85; }
+  .note { font-size:13px; color:var(--sub); text-align:center; margin:0 0 14px; min-height:20px; }
+  .note.ok { color:var(--ok); font-weight:700; }
+  ol { margin:0; padding:0; list-style:none; counter-reset:s; }
+  ol li { counter-increment:s; position:relative; padding:0 0 14px 40px; }
+  ol li:last-child { padding-bottom:0; }
+  ol li::before { content:counter(s); position:absolute; left:0; top:1px; width:27px; height:27px; border-radius:50%; background:#e8efff; color:var(--main); font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; }
+  .k { display:inline-block; background:#eef1f6; border-radius:7px; padding:1px 8px; font-weight:700; white-space:nowrap; }
+  .em { color:var(--warn); font-weight:700; }
+  .small { font-size:13px; color:var(--sub); margin:6px 0 0; }
+  h2 { font-size:15px; margin:0 0 10px; }
+  .tel { color:var(--main); text-decoration:none; font-weight:700; }
+  .bad { text-align:center; padding:28px 8px; color:var(--sub); }
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+
+<script>
+/* 받는 주소 · 카드사별 화면 — 주소에는 카드사·연도·기간만 실음(개인정보 없음)
+   주소 모양: card-send.html#c=shinhan&y=2026&p=h2   (p: h1 상반기 · h2 하반기 · y 1년) */
+var OFFICE = { mail: 'chiojs@naver.com', tel: '02-497-0081', name: '최주석세무회계사무소' };
+
+var SITES = {
+  shinhan: {
+    name: '신한카드',
+    url: 'https://www.shinhancard.com/mob/MOBFM210N/MOBFM210R01.shc',
+    menu: '개인사업자 이용내역',
+    /* 2026-12-11 화면 확인: 처음 열면 올해 1.1~6.30이 조회돼 있음.
+       필터(오른쪽 위 조절 단추) 안: 1년(오늘에서 12개월 전 같은 날~오늘, 처음 골라져 있음) · 상반기·하반기(올해) · 직접선택
+       직접선택은 365일 전까지, 1~6월에는 작년 1월 1일부터. 끝 날짜는 오늘까지 */
+    plan: function (today, from, to) {
+      var y = today.getFullYear();
+      var end = to > today ? today : to;                       // 아직 안 온 날은 오늘까지만 조회됨
+      if (same(from, d(y, 1, 1)) && same(to, d(y, 6, 30))) return { kind: 'default' };
+      if (same(from, d(y, 7, 1)) && same(to, d(y, 12, 31))) return { kind: 'btn', btn: '하반기' };
+      var ago = new Date(today.getFullYear(), today.getMonth() - 12, today.getDate());
+      if (from >= ago) return { kind: 'btn', btn: '1년', keep: true };
+      var min = today.getMonth() <= 5 ? d(y - 1, 1, 1) : new Date(today.getTime() - 365 * 864e5);
+      if (from < min) return { kind: 'late', from: from, to: end };
+      return { kind: 'custom', from: from, to: end };
+    }
+  }
+};
+
+function d(y, m, day) { return new Date(y, m - 1, day); }
+function same(a, b) { return a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate(); }
+function fmt(x) { return x.getFullYear() + '.' + ('0' + (x.getMonth() + 1)).slice(-2) + '.' + ('0' + x.getDate()).slice(-2); }
+function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+
+function readHash() {
+  var o = {};
+  location.hash.replace(/^#/, '').split('&').forEach(function (kv) {
+    var i = kv.indexOf('=');
+    if (i > 0) o[kv.slice(0, i)] = decodeURIComponent(kv.slice(i + 1));
+  });
+  return o;
+}
+
+function period(y, p) {
+  if (p === 'h1') return { from: d(y, 1, 1), to: d(y, 6, 30), label: y + '년 상반기 (1~6월)' };
+  if (p === 'h2') return { from: d(y, 7, 1), to: d(y, 12, 31), label: y + '년 하반기 (7~12월)' };
+  return { from: d(y, 1, 1), to: d(y, 12, 31), label: y + '년 1년 (1~12월)' };
+}
+
+function copyMail() {
+  var t = OFFICE.mail;
+  if (navigator.clipboard && window.isSecureContext) {
+    return navigator.clipboard.writeText(t).then(function () { return true; }, function () { return oldCopy(t); });
+  }
+  return Promise.resolve(oldCopy(t));
+}
+function oldCopy(t) {
+  try {
+    var ta = document.createElement('textarea');
+    ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, t.length);
+    var ok = document.execCommand('copy'); document.body.removeChild(ta); return ok;
+  } catch (e) { return false; }
+}
+
+function render() {
+  var q = readHash(), site = SITES[q.c], app = document.getElementById('app');
+  var y = parseInt(q.y, 10);
+  if (!site || !(y >= 2020 && y <= 2100)) {
+    app.innerHTML = '<p class="office">' + esc(OFFICE.name) + '</p><div class="card bad">안내 주소가 올바르지 않습니다.<br>사무실에서 받은 링크를 다시 눌러 주세요.<br><br>' +
+      '<a class="tel" href="tel:' + OFFICE.tel + '">' + OFFICE.tel + '</a></div>';
+    return;
+  }
+  var pr = period(y, q.p), plan = site.plan(new Date(), pr.from, pr.to);
+  var stepPeriod;
+  if (plan.kind === 'default') {
+    stepPeriod = '기간은 <span class="em">건드리지 않습니다.</span> 처음 나온 화면 그대로 두세요.';
+  } else if (plan.kind === 'btn' && plan.keep) {
+    stepPeriod = '오른쪽 위 <span class="k">필터</span> 단추 → <span class="k">1년</span>이 골라진 그대로 맨 아래 <span class="k">조회</span>';
+  } else if (plan.kind === 'btn') {
+    stepPeriod = '오른쪽 위 <span class="k">필터</span> 단추 → <span class="k">' + plan.btn + '</span> → 맨 아래 <span class="k">조회</span>';
+  } else {
+    stepPeriod = '오른쪽 위 <span class="k">필터</span> 단추 → <span class="k">직접선택</span> → <span class="em">' + fmt(plan.from) + ' ~ ' + fmt(plan.to) + '</span> → <span class="k">조회</span>' +
+      (plan.kind === 'late' ? '<p class="small">이 기간이 선택되지 않으면 사무실로 전화 주세요.</p>' : '');
+  }
+  app.innerHTML =
+    '<p class="office">' + esc(OFFICE.name) + '</p>' +
+    '<h1>' + esc(site.name) + ' 사용내역 보내기</h1>' +
+    '<p class="lead">' + esc(pr.label) + ' · 1분이면 됩니다</p>' +
+    '<div class="card"><h2>받는 메일 주소</h2><div class="mail"><b id="mail">' + esc(OFFICE.mail) + '</b>' +
+    '<button class="mini" id="cp" type="button">복사</button></div></div>' +
+    '<button class="go" id="go" type="button">주소 복사하고 ' + esc(site.name) + ' 열기</button>' +
+    '<p class="note" id="note">누르면 위 주소가 복사되고 ' + esc(site.name) + ' 화면으로 넘어갑니다</p>' +
+    '<div class="card"><h2>' + esc(site.name) + ' 화면에서 할 일</h2><ol>' +
+    '<li>본인 인증으로 <b>로그인</b>합니다.<p class="small">\'' + esc(site.menu) + '\' 화면이 열립니다.</p></li>' +
+    '<li>' + stepPeriod + '</li>' +
+    '<li>화면을 <b>맨 아래</b>로 내려 <span class="k">이메일 발송</span>을 누릅니다.</li>' +
+    '<li>주소 칸에 들어 있는 주소를 <span class="em">지우고</span>, 칸을 길게 눌러 <span class="k">붙여넣기</span> → 발송</li>' +
+    '</ol></div>' +
+    '<div class="card"><h2>이럴 때는</h2>' +
+    '<p class="small" style="margin-top:0"><b>본인 메일로 보내 버렸어요</b> — 받은 메일을 <b>' + esc(OFFICE.mail) + '</b> 로 전달해 주시면 됩니다.</p>' +
+    '<p class="small"><b>붙여넣기가 안 돼요</b> — 위 [복사]를 다시 누르거나 주소를 직접 적어 주세요.</p>' +
+    '<p class="small"><b>잘 모르겠어요</b> — <a class="tel" href="tel:' + OFFICE.tel + '">' + OFFICE.tel + '</a></p></div>';
+
+  var note = document.getElementById('note');
+  document.getElementById('cp').onclick = function () {
+    copyMail().then(function (ok) { note.className = 'note' + (ok ? ' ok' : ''); note.textContent = ok ? '주소를 복사했습니다' : '복사가 안 됐습니다 — 주소를 길게 눌러 복사해 주세요'; });
+  };
+  document.getElementById('go').onclick = function () {
+    copyMail().then(function (ok) {
+      note.className = 'note' + (ok ? ' ok' : '');
+      note.textContent = ok ? '주소를 복사했습니다 — ' + site.name + '로 넘어갑니다' : '복사가 안 됐습니다 — 주소를 적어 두고 넘어갑니다';
+      setTimeout(function () { location.href = site.url; }, ok ? 700 : 1800);
+    });
+  };
+}
+window.addEventListener('hashchange', render);
+render();
+</script>
+</body>
+</html>
