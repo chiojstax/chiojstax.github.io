@@ -1,6 +1,18 @@
 {
-  "updated": "2026.12.12",
+  "updated": "2026.12.13",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
+      "date": "2026.12.13",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080223"
+    },
+    {
+      "src": "재정경제부",
+      "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
+      "date": "2026.12.13",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222"
+    },
     {
       "src": "재정경제부",
       "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
@@ -78,18 +90,6 @@
       "title": "제278차 대외경제장관회의 개최",
       "date": "2026.12.09",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080180"
-    },
-    {
-      "src": "재정경제부",
-      "title": "비상경제장관회의 개최",
-      "date": "2026.12.09",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080181"
-    },
-    {
-      "src": "재정경제부",
-      "title": "제13회 「KTB(Korea Treasury Bond)) 국제 컨퍼런스」 개최",
-      "date": "2026.12.08",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080160"
     }
   ]
 }
