@@ -1,5 +1,5 @@
 {
-  "updated": "2026.12.13",
+  "updated": "2026.12.14",
   "items": [
     {
       "src": "재정경제부",
@@ -12,12 +12,6 @@
       "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
       "date": "2026.12.13",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080222"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2026년 원화표시 외국환평형기금 채권(원화외평채) 우수기관 선정",
-      "date": "2026.12.11",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080213"
     },
     {
       "src": "재정경제부",
@@ -90,6 +84,12 @@
       "title": "제278차 대외경제장관회의 개최",
       "date": "2026.12.09",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080180"
+    },
+    {
+      "src": "재정경제부",
+      "title": "비상경제장관회의 개최",
+      "date": "2026.12.09",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080181"
     }
   ]
 }
