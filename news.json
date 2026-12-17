@@ -1,6 +1,12 @@
 {
-  "updated": "2026.12.16",
+  "updated": "2026.12.17",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "[보도참고] 2026년 12월 최근 경제동향",
+      "date": "2026.12.17",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080260"
+    },
     {
       "src": "재정경제부",
       "title": "제14차 관계부처 합동 일자리전담반(TF) 개최",
@@ -84,12 +90,6 @@
       "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
       "date": "2026.12.10",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203"
-    },
-    {
-      "src": "재정경제부",
-      "title": "권대영 제1차관, 서비스산업총연합회 창립 14주년 기념행사 축사",
-      "date": "2026.12.10",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080199"
     }
   ]
 }
