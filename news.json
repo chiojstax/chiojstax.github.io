@@ -1,11 +1,29 @@
 {
-  "updated": "2026.12.17",
+  "updated": "2026.12.18",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "비상경제장관회의 개최",
+      "date": "2026.12.18",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080270"
+    },
+    {
+      "src": "재정경제부",
+      "title": "제 26회 광역두만개발계획(GTI) 총회 참석",
+      "date": "2026.12.17",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080266"
+    },
     {
       "src": "재정경제부",
       "title": "[보도참고] 2026년 12월 최근 경제동향",
       "date": "2026.12.17",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080260"
+    },
+    {
+      "src": "재정경제부",
+      "title": "민간자격 등록폐지 공고(아동경제놀이지도사 외 3건)",
+      "date": "2026.12.17",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080264"
     },
     {
       "src": "재정경제부",
@@ -72,24 +90,6 @@
       "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
       "date": "2026.12.10",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202"
-    },
-    {
-      "src": "재정경제부",
-      "title": "확대 거시경제금융회의 개최",
-      "date": "2026.12.10",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080200"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최",
-      "date": "2026.12.10",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080195"
-    },
-    {
-      "src": "재정경제부",
-      "title": "생산세액공제 시행준비 TF 킥오프회의 개최",
-      "date": "2026.12.10",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080203"
     }
   ]
 }
