@@ -1,6 +1,12 @@
 {
-  "updated": "2026.12.18",
+  "updated": "2026.12.21",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "[보도참고] 「제9차 한미전략투자 운영위원회」 개최, 텍사스 가스복합화력발전 프로젝트 2차 투자금 76억불 집행 의결",
+      "date": "2026.12.18",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080273"
+    },
     {
       "src": "재정경제부",
       "title": "비상경제장관회의 개최",
@@ -84,12 +90,6 @@
       "title": "2027년 정부포상 운영계획",
       "date": "2026.12.11",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080216"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고]아세안+3 거시경제조사기구(AMRO) 2026 한국 연례협의 결과 발표",
-      "date": "2026.12.10",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080202"
     }
   ]
 }
