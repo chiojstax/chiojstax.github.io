@@ -1,6 +1,30 @@
 {
-  "updated": "2026.12.23",
+  "updated": "2026.12.24",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "2027년 1월 개인투자용 국채 발행계획 발표",
+      "date": "2026.12.24",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080349"
+    },
+    {
+      "src": "재정경제부",
+      "title": "청년의 목소리로 더 나은 내일을 그리다",
+      "date": "2026.12.23",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080330"
+    },
+    {
+      "src": "재정경제부",
+      "title": "공공기관운영위원회, 민간위원장 주재 첫 회의 개최",
+      "date": "2026.12.23",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080344"
+    },
+    {
+      "src": "재정경제부",
+      "title": "[보도참고] Fitch, 한국 국가신용등급 'AA-, 안정적'으로 유지",
+      "date": "2026.12.23",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080350"
+    },
     {
       "src": "재정경제부",
       "title": "채권 발행기관 협의체 제5차 회의 개최",
@@ -66,30 +90,6 @@
       "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
       "date": "2026.12.21",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080278"
-    },
-    {
-      "src": "재정경제부",
-      "title": "대외경제협력기금(EDCF) 기업 간담회 개최",
-      "date": "2026.12.21",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080288"
-    },
-    {
-      "src": "재정경제부",
-      "title": "중소기업기술마켓 도약 한마당 개최",
-      "date": "2026.12.21",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080292"
-    },
-    {
-      "src": "재정경제부",
-      "title": "경제현안간담회 개최",
-      "date": "2026.12.20",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080279"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 「제9차 한미전략투자 운영위원회」 개최, 텍사스 가스복합화력발전 프로젝트 2차 투자금 76억불 집행 의결",
-      "date": "2026.12.18",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080273"
     }
   ]
 }
