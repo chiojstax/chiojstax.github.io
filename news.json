@@ -1,11 +1,17 @@
 {
-  "updated": "2026.12.24",
+  "updated": "2026.12.25",
   "items": [
     {
       "src": "재정경제부",
       "title": "2027년 1월 개인투자용 국채 발행계획 발표",
       "date": "2026.12.24",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080349"
+    },
+    {
+      "src": "재정경제부",
+      "title": "27.1월 국고채, 재정증권, 원화표시 외평채 발행 계획",
+      "date": "2026.12.24",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080355"
     },
     {
       "src": "재정경제부",
@@ -84,12 +90,6 @@
       "title": "제7차 범부처 EDCF 사업심의위원회 개최",
       "date": "2026.12.21",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080276"
-    },
-    {
-      "src": "재정경제부",
-      "title": "[보도참고] 양극화 완화 국민 정책제안 공모 실시중",
-      "date": "2026.12.21",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080278"
     }
   ]
 }
