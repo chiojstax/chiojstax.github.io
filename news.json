@@ -1,6 +1,12 @@
 {
-  "updated": "2026.12.27",
+  "updated": "2026.12.28",
   "items": [
+    {
+      "src": "재정경제부",
+      "title": "경제현안간담회 개최",
+      "date": "2026.12.27",
+      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080357"
+    },
     {
       "src": "재정경제부",
       "title": "2027년 1월 개인투자용 국채 발행계획 발표",
@@ -84,12 +90,6 @@
       "title": "디지털자산 과세 민관합동 워킹그룹 출범",
       "date": "2026.12.21",
       "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080275"
-    },
-    {
-      "src": "재정경제부",
-      "title": "제7차 범부처 EDCF 사업심의위원회 개최",
-      "date": "2026.12.21",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080276"
     }
   ]
 }
