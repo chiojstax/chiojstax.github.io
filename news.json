@@ -1,95 +1,115 @@
 {
-  "updated": "2026.12.31",
+  "updated": "2027.01.01",
+  "ok": {
+    "nts_press": "2027.01.01 00:07",
+    "nts_letter": "2027.01.01 00:07",
+    "mofe": "2027.01.01 00:07"
+  },
   "items": [
     {
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "2027년 ｢오피스텔 및 상업용 건물 기준시가｣&｢건물 기준시가 계산방법｣ 정기 고시",
+      "date": "2026.12.31",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356998"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_letter",
+      "title": "제1193호 뉴스레터, 2026년 청년 연말정산 혜택 총정리",
+      "date": "2026.12.31",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2209&bbsId=1022&nttSn=1357012"
+    },
+    {
       "src": "재정경제부",
+      "group": "mofe",
       "title": "2027년 일상 속 내 생활을 바꿀 혜택, 새해 달라지는 정책 350건을 한눈에",
       "date": "2026.12.31",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080425"
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080425"
     },
     {
       "src": "재정경제부",
-      "title": "물가관계차관회의 개최",
-      "date": "2026.12.31",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080426"
-    },
-    {
-      "src": "재정경제부",
-      "title": "소상공인 등에 대한 국유재산·공유재산 임대료 부담 완화 기간 1년 연장",
-      "date": "2026.12.30",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080423"
-    },
-    {
-      "src": "재정경제부",
+      "group": "mofe",
       "title": "[보도참고] 금번 소득세 과세표준 구간 상향과 2년 주기 조정은 근로자·자영업자 등을 위한 소득세 체계의 합리적 개편입니다.",
       "date": "2026.12.30",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080424"
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080424"
     },
     {
       "src": "재정경제부",
-      "title": "'26.11월 산업활동동향 및 평가",
-      "date": "2026.12.30",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080406"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2027년 원/위안 직거래시장 시장조성자 선정",
-      "date": "2026.12.30",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080410"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2027년 1분기 적용 공공자금관리기금 금리 공지",
-      "date": "2026.12.30",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000030&menuNo=4050100&searchNttId=MOSF_000000000080409"
-    },
-    {
-      "src": "재정경제부",
-      "title": "'26년 하반기 공급망안정화 선도사업자 선정 결과",
-      "date": "2026.12.29",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080398"
-    },
-    {
-      "src": "재정경제부",
-      "title": "국민에게 더 가까이, 일상은 더 편리하게 대국민 체감형 서비스 선정",
-      "date": "2026.12.29",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080380"
-    },
-    {
-      "src": "재정경제부",
-      "title": "현장과 정부를 잇는 민생대전환위원회 설치",
-      "date": "2026.12.29",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080389"
-    },
-    {
-      "src": "재정경제부",
-      "title": "2027년 국고채 발행계획 및 국채시장 정책방향",
-      "date": "2026.12.29",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080393"
-    },
-    {
-      "src": "재정경제부",
+      "group": "mofe",
       "title": "靑, 「월급방위대」 1호 과제로 「물가를 반영한 소득세 과표구간 합리적 개편 및 식대 비과세 상향」 발표",
       "date": "2026.12.29",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080394"
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080394"
     },
     {
-      "src": "재정경제부",
-      "title": "\"알차게 배우고 마음껏 누볐습니다\"",
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "외국인 근로자 연말정산, 미리 알고 제대로 준비하세요!",
       "date": "2026.12.28",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080359"
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356941"
     },
     {
       "src": "재정경제부",
+      "group": "mofe",
       "title": "주가 누르기 방지 제도를 우회하지 못하도록 적용 제외요건, 납세자 반증 인정 사유 등을 엄격하고 객관적으로 정하겠습니다.",
       "date": "2026.12.28",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080361"
+      "url": "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080361"
     },
     {
-      "src": "재정경제부",
-      "title": "\"민생침해에는 단호하게, 국민의 불편에는 한발 먼저!\"...도전과 선제적 대응으로 빛난 적극행정 주역들",
-      "date": "2026.12.28",
-      "url": "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000080362"
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "호우･우박･강풍 피해 특별재난지역 납세자에 대한 적극적인 세정지원 실시",
+      "date": "2026.12.24",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356901"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "청년의 지갑을 지켜주는 알짜 세금 혜택, 놓치지 마세요!",
+      "date": "2026.12.23",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356871"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "국세청 체납관리단 실태확인원 1만 명, 올해 활동 마무리",
+      "date": "2026.12.23",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356869"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "2026년 불성실 기부금수령단체, 조세포탈범, 해외금융계좌 신고의무 위반자 및 세금계산서 발급의무 등 위반자 명단 공개",
+      "date": "2026.12.22",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356862"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "2026년 고액･상습체납자 개인 7,263명, 법인 4,377개 명단공개",
+      "date": "2026.12.22",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356861"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_press",
+      "title": "해외 황제사택·비자금 조성으로 국부를 유출한역외탈세 혐의자 세무조사 착수",
+      "date": "2026.12.21",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&bbsId=1028&nttSn=1356852"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_letter",
+      "title": "제1192호 뉴스레터, 고액·상습체납자 집중 추적, 은닉재산 3조2천억 원 징수·확보",
+      "date": "2026.12.21",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2209&bbsId=1022&nttSn=1356844"
+    },
+    {
+      "src": "국세청",
+      "group": "nts_letter",
+      "title": "제1191호 뉴스레터, 2027년 홈택스가 이렇게 달라집니다!",
+      "date": "2026.12.14",
+      "url": "https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2209&bbsId=1022&nttSn=1356720"
     }
   ]
 }

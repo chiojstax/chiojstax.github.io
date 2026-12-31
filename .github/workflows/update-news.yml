@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: "0 21 * * *"
   workflow_dispatch:
+    inputs:
+      test_alarm:
+        description: "알림 메일 시험 (켜면 일부러 실패로 끝냄)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -23,4 +28,12 @@ jobs:
           git config user.email "actions@github.com"
           git add news.json || true
           git diff --cached --quiet || git commit -m "update news"
-          git push || true
+          git push
+      # 소식 저장까지 끝낸 뒤에 확인한다. 실패로 끝나면 GitHub 가 메일을 보낸다.
+      - name: 이틀 넘게 못 읽은 기관이 있으면 알림
+        run: python fetch_news.py --check
+      - name: 알림 메일 시험
+        if: ${{ inputs.test_alarm }}
+        run: |
+          echo "::error title=알림 시험::알림 메일이 오는지 보려고 일부러 실패로 끝냈습니다."
+          exit 1

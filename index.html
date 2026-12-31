@@ -494,12 +494,14 @@ const photo = (cls,kind)=>`<div class="photo ${cls}">${artwork(kind)}</div>`;
 
 /* ===== 샘플 데이터 ===== */
 let NEWS_UPDATED='';
+/* 첫 화면 4칸은 국세청 소식을 먼저 보여 준다(각각 최신순) */
+const homeNews=()=>[...GOV.filter(g=>g.s==='국세청'),...GOV.filter(g=>g.s!=='국세청')].slice(0,4);
 const GOV=[
   {s:'국세청',t:"'26년 상반기분 근로장려금 신청 안내",d:'2026.09.01',u:'https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=2201&bbsId=1028'},
   {s:'국세청',t:'세무사 광고기준에 대한 고시안 행정예고',d:'2026.08.20',u:'https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=2201&bbsId=1028'},
   {s:'국세청',t:'호우 피해 지역 중소기업에 대한 세정지원 실시',d:'2026.08.18',u:'https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=2201&bbsId=1028'},
   {s:'국세청',t:'국세청 뉴스레터 – 국세청 사칭 해킹메일 주의',d:'2026.08.18',u:'https://www.nts.go.kr/nts/na/ntt/selectNttList.do?mi=2209&bbsId=1022'},
-  {s:'기획재정부',t:'보도·참고자료 최신 게시물',d:'매일 갱신',u:'https://mofe.go.kr/mn/siteguide/rssService.do?menuNo=2060000'}
+  {s:'재정경제부',t:'보도·참고자료 최신 게시물',d:'매일 갱신',u:'https://mofe.go.kr/mn/siteguide/rssService.do?menuNo=2060000'}
 ];
 
 /* ===== 공통 조각 ===== */
@@ -666,9 +668,9 @@ function pageHome(){
     <div class="wrap">
       <div class="sec-label">NEWS</div>
       <h2 class="sec-title" style="margin-bottom:16px">최신 소식</h2>
-      <p class="sec-desc" style="margin-bottom:28px">국세청과 기획재정부가 공개한 자료를 모아 보여드립니다.</p>
+      <p class="sec-desc" style="margin-bottom:28px">국세청과 재정경제부가 공개한 자료를 모아 보여드립니다.</p>
       <ul class="gov-list">
-        ${GOV.slice(0,4).map(g=>`<li><a href="${g.u}" target="_blank" rel="noopener">
+        ${homeNews().map(g=>`<li><a href="${g.u}" target="_blank" rel="noopener">
           <span class="src">${g.s}</span><span class="t">${g.t}</span><span class="d muted" style="font-size:13px; white-space:nowrap">${g.d}</span></a></li>`).join('')}
       </ul>
       <div style="margin-top:32px"><a href="#/news" class="btn btn-ink">소식 전체 보기</a></div>
@@ -832,13 +834,13 @@ function pageNews(){
   return subhead('최신 소식','최신 소식','city')+`
   <section class="sec"><div class="wrap">
     <div class="sec-label">OFFICIAL</div>
-    <h2 class="sec-title" style="margin-bottom:16px">국세청 · 기획재정부 소식</h2>
+    <h2 class="sec-title" style="margin-bottom:16px">국세청 · 재정경제부 소식</h2>
     <p class="sec-desc" style="margin-bottom:28px">공공기관이 공개한 자료를 매일 자동으로 불러옵니다. 제목을 누르면 원문으로 이동합니다.</p>
     <ul class="gov-list">
       ${GOV.map(g=>`<li><a href="${g.u}" target="_blank" rel="noopener">
         <span class="src">${g.s}</span><span class="t">${g.t}</span><span class="d muted" style="font-size:13px; white-space:nowrap">${g.d}</span></a></li>`).join('')}
     </ul>
-    <div class="notice-strip" style="margin-top:18px">${NEWS_UPDATED ? `마지막 업데이트 ${NEWS_UPDATED} · 자료 출처: 재정경제부` : '자동 갱신 준비 중입니다. 아래는 예시 목록입니다.'}</div>
+    <div class="notice-strip" style="margin-top:18px">${NEWS_UPDATED ? `마지막 업데이트 ${NEWS_UPDATED} · 자료 출처: ${[...new Set(GOV.map(g=>g.s))].join(' · ')}` : '자동 갱신 준비 중입니다. 아래는 예시 목록입니다.'}</div>
     <div style="margin-top:36px"><a href="#/contact" class="btn btn-brass">상담 문의하기</a></div>
   </div></section>`;
 }
@@ -1122,8 +1124,9 @@ async function loadNews(){
     if(!r.ok) return;
     const d = await r.json();
     if(!d.items || !d.items.length) return;
+    const esc = v => String(v||'').replace(/[&<>"']/g, c=>`&#${c.charCodeAt(0)};`);
     GOV.length = 0;
-    d.items.slice(0,15).forEach(i=>GOV.push({s:i.src, t:i.title, d:i.date, u:i.url}));
+    d.items.slice(0,15).forEach(i=>GOV.push({s:esc(i.src), t:esc(i.title), d:esc(i.date), u:esc(i.url)}));
     NEWS_UPDATED = d.updated || '';
     render();
   }catch(e){}
